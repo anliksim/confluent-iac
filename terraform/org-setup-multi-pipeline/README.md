@@ -23,7 +23,7 @@ EOF
 Subsequent pipeline
 
 ```sh
-cd org-main
+cd org-sub
 
 terraform init
 

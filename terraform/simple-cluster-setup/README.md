@@ -1,4 +1,4 @@
-# Simple org setup
+# Simple cluster setup
 
 Basic environment and cluster creation.
 

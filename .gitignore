@@ -39,3 +39,15 @@ override.tf.json
 # Ignore CLI configuration files
 .terraformrc
 terraform.rc
+
+################
+# OS / editors
+################
+.DS_Store
+.idea/
+.vscode/
+
+################
+# Local / private
+################
+CLAUDE.local.md

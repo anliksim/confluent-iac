@@ -11,13 +11,13 @@ Provisions:
 
 ## Notes
 
-There is currently no user account resource in our terraform provider. The best options to manage users by configuring SSO with automatic group mappings.
-To manage local user creation with terraform use the invitation resource together with the user data object.check.
+There is currently no user account resource in the Confluent Terraform provider. The best option to manage users is configuring SSO with automatic group mappings.
+To manage local user creation with terraform use the invitation resource together with the user data source.
  
  
 Considerations:
 - Use for_each to manage users through a variable list
-- Enable allow_delection on invitations so that entries can be removed again
+- Enable allow_deletion on invitations so that entries can be removed again
 - Remove users from the list only when:
   - invitation is still pending and you want to remove it
   - the user has been deleted through the UI
