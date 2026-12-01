@@ -19,3 +19,5 @@ Generate a Cloud API key in the UI or use the confluent CLI:
 confluent login
 confluent api-key create --resource cloud --description "Cloud API key for terraform"
 ```
+
+x
