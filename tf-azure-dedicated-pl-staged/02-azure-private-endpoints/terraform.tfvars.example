@@ -1,0 +1,37 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is gitignored.
+# Authenticate with `az login` (or ARM_* env vars).
+
+# Must be the subscription registered as Private Link Access in stage 1.
+azure_subscription_id = "00000000-0000-0000-0000-000000000000"
+
+prefix      = "cc-poc"
+owner       = "Jane Doe"
+owner_email = "jane.doe@example.com"
+tags = {
+  environment = "poc"
+}
+
+# Existing Hub VNet and subnet (read only). If you used stage 0, copy these from
+# `terraform -chdir=../00-azure-hub-vnet output -raw stage_02_tfvars`.
+hub_vnet_name                = "vnet-hub-westeurope"
+hub_vnet_resource_group_name = "rg-hub-network"
+subnet_name                  = "snet-private-endpoints"
+# subnet_name_by_zone = { "1" = "snet-pe-1", "2" = "snet-pe-2", "3" = "snet-pe-3" }
+
+# Resource group for the private endpoints and (by default) the Private DNS zone.
+resource_group_name   = "rg-cc-poc-privatelink"
+create_resource_group = false
+# dns_zone_resource_group_name = "rg-private-dns"
+
+# Spoke VNets that do not resolve DNS through the hub:
+# additional_vnet_ids_to_link = {
+#   "cc-poc-spoke1-link" = "/subscriptions/.../resourceGroups/.../providers/Microsoft.Network/virtualNetworks/vnet-spoke1"
+# }
+
+# --- Only when importing manually created resources (see README) ---
+# import_existing = true
+# private_endpoint_names = { "1" = "pe-confluent-1", "2" = "pe-confluent-2", "3" = "pe-confluent-3" }
+# private_endpoint_nic_names = { "1" = "pe-confluent-1-nic", "2" = "pe-confluent-2-nic", "3" = "pe-confluent-3-nic" }
+# private_endpoint_is_manual_connection = true
+# private_endpoint_request_message      = null
+# vnet_link_name                        = "link-vnet-hub"

@@ -1,0 +1,30 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is gitignored.
+# Authenticate with `az login` (or ARM_* env vars).
+#
+# Optional stage: only needed if you don't have a Hub VNet yet.
+
+# Use the subscription that stage 1 registers as Private Link Access.
+azure_subscription_id = "00000000-0000-0000-0000-000000000000"
+azure_region          = "westeurope" # must match stage 1
+
+prefix      = "cc-poc"
+owner       = "Jane Doe"
+owner_email = "jane.doe@example.com"
+tags = {
+  environment = "poc"
+}
+
+# Defaults: rg-<prefix>-hub and vnet-<prefix>-hub
+# resource_group_name = "rg-cc-poc-hub"
+# vnet_name           = "vnet-cc-poc-hub"
+
+address_space                  = ["10.100.0.0/24"]
+private_endpoint_subnet_name   = "snet-private-endpoints"
+private_endpoint_subnet_prefix = "10.100.0.0/28"
+
+create_client_subnet = true
+client_subnet_prefix = "10.100.0.64/26"
+
+# Subnet delegated to Azure Container Instances for the stage 4 connectivity check.
+create_aci_subnet = true
+aci_subnet_prefix = "10.100.0.16/28"

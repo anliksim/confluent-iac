@@ -1,0 +1,97 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "azure-cli@latest": {
+      "last_modified": "2026-11-22T18:15:35Z",
+      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#azure-cli",
+      "source": "devbox-search",
+      "version": "2.91.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ff4rc4fhhb3m7iif4kas3p4myszbq03x-python3.14-azure-cli-2.91.0",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/gmndz0xrszsqz99p11dkv6859hpzy20f-python3.14-azure-cli-2.91.0-dist"
+            }
+          ],
+          "store_path": "/nix/store/ff4rc4fhhb3m7iif4kas3p4myszbq03x-python3.14-azure-cli-2.91.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/7n4zxnmkvbdjhnn13f0gl9wzkaxai8zy-python3.14-azure-cli-2.91.0",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/490nrc8lr3ay69mkpbwhknljs5mv95p2-python3.14-azure-cli-2.91.0-dist"
+            }
+          ],
+          "store_path": "/nix/store/7n4zxnmkvbdjhnn13f0gl9wzkaxai8zy-python3.14-azure-cli-2.91.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/2gj44i1cd20jd2q7wawr4p9qj0fj7j3r-python3.14-azure-cli-2.91.0",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/f8p8mlz8ddz8ny6d92iiib4ic8lx7ls2-python3.14-azure-cli-2.91.0-dist"
+            }
+          ],
+          "store_path": "/nix/store/2gj44i1cd20jd2q7wawr4p9qj0fj7j3r-python3.14-azure-cli-2.91.0"
+        }
+      }
+    },
+    "confluent-cli@latest": {
+      "last_modified": "2026-11-22T18:15:35Z",
+      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#confluent-cli",
+      "source": "devbox-search",
+      "version": "4.82.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/0slrvyvx73xk22hsq47hpmfidfw24fhx-confluent-cli-4.82.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/0slrvyvx73xk22hsq47hpmfidfw24fhx-confluent-cli-4.82.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/prxj4k3san7p1szq6dm648brfkfhvz9s-confluent-cli-4.82.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/prxj4k3san7p1szq6dm648brfkfhvz9s-confluent-cli-4.82.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/xz0icav7bhfc8laj38rmfwrsznik7dvz-confluent-cli-4.82.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/xz0icav7bhfc8laj38rmfwrsznik7dvz-confluent-cli-4.82.0"
+        }
+      }
+    },
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-10-20T14:23:57Z",
+      "resolved": "github:NixOS/nixpkgs/5adc50831c259f87faeb09ddf930d43597197473?lastModified=1792506237&narHash=sha256-Q%2F8KLB6jNfpaUN1HAedE%2Fu%2FEt9feE%2FzYSsutBLKrCFk%3D"
+    }
+  }
+}

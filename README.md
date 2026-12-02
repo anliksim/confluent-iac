@@ -15,6 +15,7 @@ This is a monorepo with a flat layout: each example or group of examples lives i
 | Folder | Description |
 |---|---|
 | [`terraform/`](terraform/) | Terraform examples for Confluent Cloud: a simple cluster setup, an organization setup split across two pipelines, and local user management. *Structure to be updated: these examples will move into their own top-level folders.* |
+| [`tf-azure-dedicated-pl-staged/`](tf-azure-dedicated-pl-staged/) | Confluent Cloud Dedicated cluster on Azure with Private Link, split into Terraform stages: optional Hub VNet, Confluent network, Azure private endpoints and DNS (with optional import of existing resources), cluster, and a one-off connectivity check in Azure Container Instances. |
 | [`.github/`](.github/) | Issue and pull request templates. |
 
 New examples are added as new top-level folders. Each folder has its own `README.md` with setup instructions.

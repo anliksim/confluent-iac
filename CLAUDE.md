@@ -18,6 +18,7 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 
 - Self-contained folder with its own `README.md` (what it provisions, prerequisites, setup, cleanup).
 - Pin tool and provider versions.
+- End the example `README.md` with a "Last tested" footnote (date, OS, tool and provider versions). Update it when the example is re-tested.
 - Use a configurable prefix (e.g. `use_prefix`) or random suffix for resource names.
 - Run `terraform fmt -recursive` and `terraform validate` for Terraform code.
 

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.23.0/.schema/devbox.schema.json",
+  "packages": [
+    "azure-cli@latest",
+    "confluent-cli@latest"
+  ],
+  "shell": {
+    "scripts": {
+      "destroy": [
+        "scripts/destroy.sh $@"
+      ],
+      "validate": [
+        "scripts/validate-connectivity.sh $@"
+      ],
+      "fmt": [
+        "terraform fmt -recursive"
+      ],
+      "check": [
+        "for d in 00-azure-hub-vnet 01-confluent-network 02-azure-private-endpoints 03-dedicated-cluster 04-connectivity-check; do (cd $d && terraform init -backend=false -input=false >/dev/null && terraform validate) || exit 1; done"
+      ],
+      "connectivity-check": [
+        "scripts/run-connectivity-check.sh $@"
+      ]
+    }
+  }
+}

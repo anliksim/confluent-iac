@@ -1,0 +1,13 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is gitignored.
+# Credentials are best supplied via environment variables:
+#   export CONFLUENT_CLOUD_API_KEY=...  CONFLUENT_CLOUD_API_SECRET=...
+
+prefix       = "cc-poc"
+azure_region = "westeurope"
+
+# Subscription of the Hub VNet in which the private endpoints are created (stage 2).
+azure_subscription_id = "00000000-0000-0000-0000-000000000000"
+
+# Optional: reuse an existing environment and/or PRIVATELINK network instead of creating new ones.
+# existing_environment_id = "env-abc123"
+# existing_network_id     = "n-abc123"

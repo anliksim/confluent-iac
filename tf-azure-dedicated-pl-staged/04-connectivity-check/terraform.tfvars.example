@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is gitignored.
+# Authenticate with `az login`: the az CLI is also used to read the result.
+#
+# If you used stage 0, copy the first three values from
+# `terraform -chdir=../00-azure-hub-vnet output -raw stage_04_tfvars`.
+
+azure_subscription_id = "00000000-0000-0000-0000-000000000000"
+resource_group_name   = "rg-cc-poc-hub"
+subnet_id             = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-cc-poc-hub/providers/Microsoft.Network/virtualNetworks/vnet-cc-poc-hub/subnets/snet-aci"
+
+prefix      = "cc-poc"
+owner       = "Jane Doe"
+owner_email = "jane.doe@example.com"
+tags = {
+  environment = "poc"
+}
+
+# The default image is public.ecr.aws/docker/library/alpine:3.22 (Amazon ECR Public,
+# a mirror of the official Docker images, used instead of Docker Hub to avoid its rate limits).
+#
+# Locked-down networks without outbound internet: use an image from a registry
+# you can reach that already contains bash, dig, openssl and kcat.
+# image         = "myregistry.azurecr.io/connectivity-check:1.0"
+# install_tools = false

@@ -15,6 +15,7 @@ Use [GitHub Issues](../../issues) to report a bug or request a new example. Incl
    - prerequisites (tools, accounts, permissions)
    - setup and run steps
    - how to clean up (for example `terraform destroy`)
+   - a "Last tested" footnote at the end: date, operating system, and tool and provider versions. Update it whenever you re-test the example.
 4. Pin tool and provider versions.
 5. Add the folder to the **Repository structure** table in the root [README.md](README.md) with a one-line description, in the same pull request.
 
